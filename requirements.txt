@@ -1,5 +1,6 @@
 streamlit
-whisper
-torch
 transformers
+torch
 sentencepiece
+faster-whisper
+ffmpeg-python
