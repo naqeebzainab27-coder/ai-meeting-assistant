@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+meeting.mp3
+test.mp3
+transcript.txt
